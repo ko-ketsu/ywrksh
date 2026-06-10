@@ -1,0 +1,8 @@
+[package]
+name = "ywrksh"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# 唯一の例外依存。SIGINT 処理のためだけに使う(CLAUDE.md 決定ログ参照)
+libc = "0.2"
